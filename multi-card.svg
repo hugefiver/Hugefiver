@@ -67,7 +67,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">33</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">39</text>
   </g>
   
   <g transform="translate(35, 88)">
@@ -75,7 +75,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+18,118</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+17,569</text>
   </g>
   
   <g transform="translate(35, 112)">
@@ -83,7 +83,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-18,144</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-17,717</text>
   </g>
   
   <g transform="translate(35, 136)">
@@ -91,7 +91,7 @@
       <path d="M8.235.044a.666.666 0 0 0-.47 0l-7.07 2.886a.333.333 0 0 0 .07.633l2.902.875-.404 3.152a.333.333 0 0 0 .467.343L8 5.869l4.27 2.064a.333.333 0 0 0 .467-.343l-.404-3.152 2.902-.875a.333.333 0 0 0 .07-.633Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Net Adds:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+4,996</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+4,832</text>
   </g>
   
 
@@ -99,18 +99,18 @@
   <rect x="35" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-0)">
     
-    <rect x="35.0" y="160" width="169.70747323104095" height="10" fill="#3178c6"/>
+    <rect x="35.0" y="160" width="169.9493425920656" height="10" fill="#3178c6"/>
     
-    <rect x="204.70747323104095" y="160" width="7.322000220774919" height="10" fill="#3572A5"/>
+    <rect x="204.9493425920656" y="160" width="7.366383971768454" height="10" fill="#3572A5"/>
     
-    <rect x="212.02947345181587" y="160" width="2.0" height="10" fill="#858585"/>
+    <rect x="212.31572656383403" y="160" width="2.0" height="10" fill="#858585"/>
     
   </g>
 
   
   <circle cx="40" cy="180" r="4" fill="#3178c6"/>
   <text x="52" y="184" class="lang-name">TypeScript</text>
-  <text x="145" y="184" class="lang-pct">94.3%</text>
+  <text x="145" y="184" class="lang-pct">94.4%</text>
   
   <circle cx="40" cy="200" r="4" fill="#3572A5"/>
   <text x="52" y="204" class="lang-name">Python</text>
@@ -118,7 +118,7 @@
   
   <circle cx="40" cy="220" r="4" fill="#858585"/>
   <text x="52" y="224" class="lang-name">Other</text>
-  <text x="145" y="224" class="lang-pct">1.0%</text>
+  <text x="145" y="224" class="lang-pct">1.1%</text>
   
   
   
@@ -142,7 +142,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">298</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">312</text>
   </g>
   
   <g transform="translate(235, 88)">
@@ -150,7 +150,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+582,777</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+577,354</text>
   </g>
   
   <g transform="translate(235, 112)">
@@ -158,7 +158,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-396,815</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-401,438</text>
   </g>
   
   <g transform="translate(235, 136)">
@@ -166,7 +166,7 @@
       <path d="M8.235.044a.666.666 0 0 0-.47 0l-7.07 2.886a.333.333 0 0 0 .07.633l2.902.875-.404 3.152a.333.333 0 0 0 .467.343L8 5.869l4.27 2.064a.333.333 0 0 0 .467-.343l-.404-3.152 2.902-.875a.333.333 0 0 0 .07-.633Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Net Adds:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+316,574</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+311,194</text>
   </g>
   
 
@@ -174,26 +174,26 @@
   <rect x="235" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-1)">
     
-    <rect x="235.0" y="160" width="113.36154309452843" height="10" fill="#dea584"/>
+    <rect x="235.0" y="160" width="112.48433370168043" height="10" fill="#dea584"/>
     
-    <rect x="348.36154309452843" y="160" width="38.834339721711736" height="10" fill="#858585"/>
+    <rect x="347.48433370168044" y="160" width="39.13394555160266" height="10" fill="#858585"/>
     
-    <rect x="387.19588281624016" y="160" width="8.858894568591417" height="10" fill="#3178c6"/>
+    <rect x="386.6182792532831" y="160" width="9.17000661639133" height="10" fill="#3178c6"/>
     
   </g>
 
   
   <circle cx="240" cy="180" r="4" fill="#dea584"/>
   <text x="252" y="184" class="lang-name">Rust</text>
-  <text x="345" y="184" class="lang-pct">63.0%</text>
+  <text x="345" y="184" class="lang-pct">62.5%</text>
   
   <circle cx="240" cy="200" r="4" fill="#858585"/>
   <text x="252" y="204" class="lang-name">PowerShell</text>
-  <text x="345" y="204" class="lang-pct">21.6%</text>
+  <text x="345" y="204" class="lang-pct">21.7%</text>
   
   <circle cx="240" cy="220" r="4" fill="#3178c6"/>
   <text x="252" y="224" class="lang-name">TypeScript</text>
-  <text x="345" y="224" class="lang-pct">4.9%</text>
+  <text x="345" y="224" class="lang-pct">5.1%</text>
   
   
   
@@ -217,7 +217,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">2,967</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">2,984</text>
   </g>
   
   <g transform="translate(435, 88)">
@@ -225,7 +225,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,884,922</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,875,635</text>
   </g>
   
   <g transform="translate(435, 112)">
@@ -233,7 +233,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-1,369,743</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-1,362,370</text>
   </g>
   
   <g transform="translate(435, 136)">
@@ -241,7 +241,7 @@
       <path d="M8.235.044a.666.666 0 0 0-.47 0l-7.07 2.886a.333.333 0 0 0 .07.633l2.902.875-.404 3.152a.333.333 0 0 0 .467.343L8 5.869l4.27 2.064a.333.333 0 0 0 .467-.343l-.404-3.152 2.902-.875a.333.333 0 0 0 .07-.633Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Net Adds:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,266,865</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,259,163</text>
   </g>
   
 
@@ -249,18 +249,18 @@
   <rect x="435" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-2)">
     
-    <rect x="435.0" y="160" width="111.47519134101572" height="10" fill="#dea584"/>
+    <rect x="435.0" y="160" width="111.66573433900784" height="10" fill="#dea584"/>
     
-    <rect x="546.4751913410157" y="160" width="38.670396881368234" height="10" fill="#858585"/>
+    <rect x="546.6657343390078" y="160" width="38.73661546469633" height="10" fill="#858585"/>
     
-    <rect x="585.1455882223839" y="160" width="16.615148675475147" height="10" fill="#3178c6"/>
+    <rect x="585.4023498037042" y="160" width="15.905730688564821" height="10" fill="#3178c6"/>
     
   </g>
 
   
   <circle cx="440" cy="180" r="4" fill="#dea584"/>
   <text x="452" y="184" class="lang-name">Rust</text>
-  <text x="545" y="184" class="lang-pct">61.9%</text>
+  <text x="545" y="184" class="lang-pct">62.0%</text>
   
   <circle cx="440" cy="200" r="4" fill="#858585"/>
   <text x="452" y="204" class="lang-name">PowerShell</text>
@@ -268,7 +268,7 @@
   
   <circle cx="440" cy="220" r="4" fill="#3178c6"/>
   <text x="452" y="224" class="lang-name">TypeScript</text>
-  <text x="545" y="224" class="lang-pct">9.2%</text>
+  <text x="545" y="224" class="lang-pct">8.8%</text>
   
   
   
