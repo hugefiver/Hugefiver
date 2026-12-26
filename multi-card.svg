@@ -67,7 +67,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">48</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">46</text>
   </g>
   
   <g transform="translate(35, 88)">
@@ -75,7 +75,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+18,992</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+15,145</text>
   </g>
   
   <g transform="translate(35, 112)">
@@ -83,7 +83,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-24,885</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-21,130</text>
   </g>
   
   <g transform="translate(35, 136)">
@@ -91,7 +91,7 @@
       <path d="M8.235.044a.666.666 0 0 0-.47 0l-7.07 2.886a.333.333 0 0 0 .07.633l2.902.875-.404 3.152a.333.333 0 0 0 .467.343L8 5.869l4.27 2.064a.333.333 0 0 0 .467-.343l-.404-3.152 2.902-.875a.333.333 0 0 0 .07-.633Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Net Adds:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+2,210</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+2,118</text>
   </g>
   
 
@@ -99,26 +99,26 @@
   <rect x="35" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-0)">
     
-    <rect x="35.0" y="160" width="171.32792754844144" height="10" fill="#3178c6"/>
+    <rect x="35.0" y="160" width="170.48002641135687" height="10" fill="#3178c6"/>
     
-    <rect x="206.32792754844144" y="160" width="5.838247683235045" height="10" fill="#3572A5"/>
+    <rect x="205.48002641135687" y="160" width="6.1446021789369425" height="10" fill="#3572A5"/>
     
-    <rect x="212.16617523167648" y="160" width="2.0" height="10" fill="#858585"/>
+    <rect x="211.6246285902938" y="160" width="2.0" height="10" fill="#858585"/>
     
   </g>
 
   
   <circle cx="40" cy="180" r="4" fill="#3178c6"/>
   <text x="52" y="184" class="lang-name">TypeScript</text>
-  <text x="145" y="184" class="lang-pct">95.2%</text>
+  <text x="145" y="184" class="lang-pct">94.7%</text>
   
   <circle cx="40" cy="200" r="4" fill="#3572A5"/>
   <text x="52" y="204" class="lang-name">Python</text>
-  <text x="145" y="204" class="lang-pct">3.2%</text>
+  <text x="145" y="204" class="lang-pct">3.4%</text>
   
   <circle cx="40" cy="220" r="4" fill="#858585"/>
   <text x="52" y="224" class="lang-name">Other</text>
-  <text x="145" y="224" class="lang-pct">0.8%</text>
+  <text x="145" y="224" class="lang-pct">1.0%</text>
   
   
   
@@ -142,7 +142,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">289</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">288</text>
   </g>
   
   <g transform="translate(235, 88)">
@@ -150,7 +150,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+566,434</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+566,422</text>
   </g>
   
   <g transform="translate(235, 112)">
@@ -158,7 +158,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-405,742</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-405,730</text>
   </g>
   
   <g transform="translate(235, 136)">
@@ -174,11 +174,11 @@
   <rect x="235" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-1)">
     
-    <rect x="235.0" y="160" width="107.14950020655539" height="10" fill="#dea584"/>
+    <rect x="235.0" y="160" width="107.15049909784578" height="10" fill="#dea584"/>
     
-    <rect x="342.1495002065554" y="160" width="39.6872362887821" height="10" fill="#858585"/>
+    <rect x="342.1504990978458" y="160" width="39.68807708740126" height="10" fill="#858585"/>
     
-    <rect x="381.8367364953375" y="160" width="13.640918447692052" height="10" fill="#3178c6"/>
+    <rect x="381.83857618524706" y="160" width="13.641207438976593" height="10" fill="#3178c6"/>
     
   </g>
 
@@ -217,7 +217,7 @@
       <path d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 1 1 0-1.5h3.32a4.001 4.001 0 0 1 7.86 0h3.32a.75.75 0 1 1 0 1.5h-3.32Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Commits:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">2,982</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-val">2,970</text>
   </g>
   
   <g transform="translate(435, 88)">
@@ -225,7 +225,7 @@
       <path d="M7.75 2a.75.75 0 0 1 .75.75V7h4.25a.75.75 0 0 1 0 1.5H8.5v4.25a.75.75 0 0 1-1.5 0V8.5H2.75a.75.75 0 0 1 0-1.5H7V2.75A.75.75 0 0 1 7.75 2Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Added:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,887,286</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,886,169</text>
   </g>
   
   <g transform="translate(435, 112)">
@@ -233,7 +233,7 @@
       <path d="M2.75 7.75h10.5a.75.75 0 0 1 0 1.5H2.75a.75.75 0 0 1 0-1.5Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Deleted:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-1,369,098</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-del">-1,368,966</text>
   </g>
   
   <g transform="translate(435, 136)">
@@ -241,7 +241,7 @@
       <path d="M8.235.044a.666.666 0 0 0-.47 0l-7.07 2.886a.333.333 0 0 0 .07.633l2.902.875-.404 3.152a.333.333 0 0 0 .467.343L8 5.869l4.27 2.064a.333.333 0 0 0 .467-.343l-.404-3.152 2.902-.875a.333.333 0 0 0 .07-.633Z"></path>
     </svg>
     <text x="22" y="0" dominant-baseline="central" class="stat-label">Net Adds:</text>
-    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,259,890</text>
+    <text x="180" y="0" dominant-baseline="central" text-anchor="end" class="stat-add">+8,258,904</text>
   </g>
   
 
@@ -249,11 +249,11 @@
   <rect x="435" y="160" width="180" height="10" rx="5" class="lang-bar-bg"/>
   <g clip-path="url(#bar-clip-2)">
     
-    <rect x="435.0" y="160" width="111.5155155353389" height="10" fill="#dea584"/>
+    <rect x="435.0" y="160" width="111.528743151295" height="10" fill="#dea584"/>
     
-    <rect x="546.5155155353389" y="160" width="38.689235386371045" height="10" fill="#858585"/>
+    <rect x="546.528743151295" y="160" width="38.69409866051388" height="10" fill="#858585"/>
     
-    <rect x="585.2047509217099" y="160" width="16.126565522927923" height="10" fill="#3178c6"/>
+    <rect x="585.2228418118088" y="160" width="16.1063918545776" height="10" fill="#3178c6"/>
     
   </g>
 
@@ -268,7 +268,7 @@
   
   <circle cx="440" cy="220" r="4" fill="#3178c6"/>
   <text x="452" y="224" class="lang-name">TypeScript</text>
-  <text x="545" y="224" class="lang-pct">9.0%</text>
+  <text x="545" y="224" class="lang-pct">8.9%</text>
   
   
   
